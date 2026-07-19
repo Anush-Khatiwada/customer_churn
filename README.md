@@ -28,9 +28,10 @@ Trained on the IBM Telco Customer Churn dataset. The model was evaluated on a st
 | **Accuracy** | `80.0%` | Overall correct prediction rate. |
 | **ROC-AUC** | `0.8394` | Excellent class separation (84% chance of ranking a churner higher than a non-churner). |
 | **Recall (Churn)**| `0.81` | **Crucial metric:** Successfully identifies 81% of all customers who are actually going to leave. |
-![confusion_matrix](image.png)
 
 ---
+![confusion_matrix](image.png)
+
 
 ## 🧠 How It Works
 
